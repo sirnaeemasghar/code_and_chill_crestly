@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Crestly — your calm daily planner — © 2026 Hasib (OVERSHOOT). All rights reserved. Licensed, not sold: see LICENSE.md. -->
+<html lang="en" data-theme="dark">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Crestly — your calm daily planner</title>
+  <meta name="description" content="Crestly is a calm daily planner in frosted glass over a mountain morning: a live clock and greeting, the quote of the day, a month calendar, today's goals, a pomodoro focus timer, a habit tracker, water, sleep and mood, today's plan as a timeline, a journal and weekly insights — light and dark, fully animated." />
+  <meta name="theme-color" content="#0f1714" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Crestly — your calm daily planner" />
+  <meta property="og:description" content="Goals, focus, habits, plans and wellness on frosted glass over a mountain morning." />
+  <link rel="preload" href="/crestly/fonts/urbanist/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    /* Before first paint: the saved theme, appearance and sidebar width, so a
+       reload never flashes the wrong look or the wrong sidebar. The derived
+       variables are stored by src/appearance.ts (crestly:appearance-css), so
+       this script only copies them. Under ?record the page waits for the rig
+       and ignores anything saved. */
+    (function (d) {
+      d.classList.add('js');
+      var rec = /[?&]record\b/.test(location.search);
+      if (rec) d.classList.add('is-record');
+      var th = location.search.match(/[?&]theme=(dark|light)\b/);
+      var p = null, css = null, rail = false;
+      try {
+        if (!rec) {
+          p = JSON.parse(localStorage.getItem('crestly:appearance') || 'null');
+          css = JSON.parse(localStorage.getItem('crestly:appearance-css') || 'null');
+          rail = localStorage.getItem('crestly:rail') === '1';
+        }
+      } catch (e) {}
+      var t = p && p.v === 1 && p.theme ? p.theme : 'dark';
+      if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (t !== 'light') t = 'dark';
+      if (rec && th) t = th[1];
+      d.dataset.theme = t;
+      d.dataset.surface = 'glass';
+      if (css && css[t]) {
+        for (var k in css[t]) if (k.slice(0, 2) === '--') d.style.setProperty(k, css[t][k]);
+        ['surface', 'density', 'motion', 'head'].forEach(function (x) { if (css[x]) d.dataset[x] = css[x]; });
+      }
+      /* the rig hands over a text size the way a saved preference would (?scale=1.12) */
+      var sc = rec && location.search.match(/[?&]scale=(1\.12|1\.25|0\.9|1)\b/);
+      if (sc) d.style.setProperty('--text-scale', sc[1]);
+      var w = innerWidth;
+      if (rec && /[?&]rail\b/.test(location.search)) rail = true;
+      if (w > 760 && (rail || w < 1280)) d.classList.add('is-rail');
+      document.querySelector('meta[name="theme-color"]').setAttribute('content', t === 'dark' ? '#0f1714' : '#d7e0d9');
+    })(document.documentElement);
+  </script>
+  <script type="module" crossorigin src="/crestly/assets/index-BrnPOa17.js"></script>
+  <link rel="stylesheet" crossorigin href="/crestly/assets/index-ew-hBtee.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="root"></div>
+  <noscript><p style="padding:24px">Crestly needs JavaScript to run.</p></noscript>
+</body>
+</html>
