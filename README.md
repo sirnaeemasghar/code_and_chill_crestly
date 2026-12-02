@@ -2,6 +2,8 @@
 
 This local project runs the public Crestly preview, using its original browser bundles, styles, font, photos, seeded planner data, and animations. The compiled application lives in `public/crestly`. The original React and TypeScript source files belong to the template download.
 
+[![Live Website](https://img.shields.io/badge/Live%20Website-Open%20Crestly-blue?style=for-the-badge)](https://sirnaeemasghar.github.io/code_and_chill_crestly/crestly/)
+
 ## Credits & Disclaimer
 
 - **Original Creator:** All credit for the original design and product goes to **Code and Chill**. If you would like to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).
