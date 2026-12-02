@@ -2,6 +2,12 @@
 
 This local project runs the public Crestly preview, using its original browser bundles, styles, font, photos, seeded planner data, and animations. The compiled application lives in `public/crestly`. The original React and TypeScript source files belong to the template download.
 
+## Credits & Disclaimer
+
+- **Original Creator:** All credit for the original design and product goes to **Code and Chill**. If you would like to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).
+- **Disclaimer:** I am **not** the original creator of Crestly. I saw this project and tried to recreate the website for learning and personal exploration. No copyright infringement is intended; all rights and ownership of the original work remain with the original creator.
+- **Repository:** If this recreation looks good or suits your needs, feel free to download the source code from this GitHub repository — and if you found it helpful, please hit the **Star** button!
+
 ## Run locally
 
 Use Node.js 20 or newer. The project has no packages to install.
