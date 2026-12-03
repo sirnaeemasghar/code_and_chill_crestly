@@ -1,16 +1,16 @@
 # Crestly
 
-This local project runs the public Crestly preview, using its original browser bundles, styles, font, photos, seeded planner data, and animations. The compiled application lives in `public/crestly`. The original React and TypeScript source files belong to the template download.
+This project provides a local frontend demonstration of Crestly.
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-Open%20Crestly-blue?style=for-the-badge)](https://sirnaeemasghar.github.io/code_and_chill_crestly/crestly/)
 
 ## Credits & Disclaimer
 
-**This is not my original design.** I wrote my own recreation code for Crestly as a learning and showcase project, using the original Code and Chill preview as a reference. The original design and product belong to Code and Chill. This repository also includes published frontend bundles as described below; I do not claim authorship of those third-party components.
+This is an unofficial, independently developed frontend recreation created for learning and demonstration. I wrote the recreation code using the publicly accessible website as a visual reference. I do not claim ownership of the original design, branding, or third-party materials.
 
-- **Original Creator:** All credit for the original design and product goes to **Code and Chill**. If you would like to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).
-- **Disclaimer:** I am **not** the original creator of Crestly. I saw this project and tried to recreate the website for learning and personal exploration. No copyright infringement is intended; all rights and ownership of the original work remain with the original creator.
-- **Repository:** If this recreation looks good or suits your needs, feel free to download the source code from this GitHub repository — and if you found it helpful, please hit the **Star** button!
+The original design inspiration is credited to [Code and Chill](https://codeandchill.store/). This project is not affiliated with, endorsed by, or an official release of Code and Chill. For the official template, visit the original creator's website.
+
+Any rights in third-party materials remain with their respective owners. Public access to this repository does not grant permission to reuse third-party materials. Please ensure you have the necessary permissions before reuse or redistribution.
 
 ## Run locally
 
