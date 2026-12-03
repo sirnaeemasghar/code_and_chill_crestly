@@ -6,6 +6,8 @@ This local project runs the public Crestly preview, using its original browser b
 
 ## Credits & Disclaimer
 
+**This is not my original design.** I wrote my own recreation code for Crestly as a learning and showcase project, using the original Code and Chill preview as a reference. The original design and product belong to Code and Chill. This repository also includes published frontend bundles as described below; I do not claim authorship of those third-party components.
+
 - **Original Creator:** All credit for the original design and product goes to **Code and Chill**. If you would like to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).
 - **Disclaimer:** I am **not** the original creator of Crestly. I saw this project and tried to recreate the website for learning and personal exploration. No copyright infringement is intended; all rights and ownership of the original work remain with the original creator.
 - **Repository:** If this recreation looks good or suits your needs, feel free to download the source code from this GitHub repository — and if you found it helpful, please hit the **Star** button!
